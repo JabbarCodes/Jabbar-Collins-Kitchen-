@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Collins Kitchen · Modern Soul Food</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">Collins Kitchen</div>
+    <nav class="nav-links">
+      <a href="#hero">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#visit">Visit</a>
+      <a href="#reservations" class="btn-nav">Reservations</a>
+    </nav>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <h1>Modern soul food with a hometown heart.</h1>
+      <p>Slow-cooked flavor, fast-city energy. Grab a plate, link with friends, and stay a while.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn-primary">View Menu</a>
+        <a href="#reservations" class="btn-ghost">Book a Table</a>
+      </div>
+      <div class="hero-meta">
+        <span>🔥 Hot honey wings</span>
+        <span>🎵 Late-night playlist vibes</span>
+        <span>📍 Midtown ATL</span>
+      </div>
+    </div>
+    <div class="hero-image"></div>
+  </section>
+
+  <section id="menu" class="menu">
+    <header class="section-header">
+      <h2>Menu Highlights</h2>
+      <p>Swipe through Collins favorites or filter by category.</p>
+      <div class="pill-filters">
+        <button class="pill active" data-category="all">All</button>
+        <button class="pill" data-category="starters">Starters</button>
+        <button class="pill" data-category="mains">Mains</button>
+        <button class="pill" data-category="desserts">Desserts</button>
+        <button class="pill" data-category="drinks">Drinks</button>
+      </div>
+    </header>
+
+    <div class="menu-grid" id="menu-grid">
+      <!-- Filled by script.js -->
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="about-card">
+      <h2>Built for the city, inspired by home.</h2>
+      <p>Collins Kitchen is what happens when family recipes meet web dev energy. The menu is coded for comfort: crispy, saucy, and never doing too much.</p>
+      <p>Whether you're pulling up solo with your laptop or rolling in deep with friends, there’s a seat for you.</p>
+      <ul>
+        <li>Locally sourced ingredients where possible</li>
+        <li>Rotating seasonal specials</li>
+        <li>Curated playlists and weekend events</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="visit" class="visit">
+    <div class="visit-card">
+      <h2>Pull up on us</h2>
+      <p><strong>Address:</strong> 123 Midtown Ave, Atlanta, GA</p>
+      <p><strong>Hours:</strong></p>
+      <ul>
+        <li>Mon–Thu: 11am – 10pm</li>
+        <li>Fri–Sat: 11am – 12am</li>
+        <li>Sun: 11am – 9pm</li>
+      </ul>
+      <div class="map-embed">
+        <iframe
+          title="Google Maps demo"
+          src="https://maps.google.com/maps?q=midtown%20atlanta&t=&z=13&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section id="reservations" class="reservations">
+    <div class="res-card">
+      <h2>Book a table</h2>
+      <p>Drop your info and we’ll confirm your reservation. This is a front-end demo only (no real bookings).</p>
+      <form id="res-form">
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="date">Date</label>
+            <input id="date" name="date" type="date" required />
+          </div>
+          <div class="field">
+            <label for="time">Time</label>
+            <input id="time" name="time" type="time" required />
+          </div>
+          <div class="field">
+            <label for="party">Party size</label>
+            <input id="party" name="party" type="number" min="1" max="12" value="2" required />
+          </div>
+        </div>
+        <div class="field">
+          <label for="notes">Notes</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Allergies, occasions, etc."></textarea>
+        </div>
+        <button class="btn-primary" type="submit">Submit Request</button>
+        <p class="form-note">Form submissions are stored in your browser's `localStorage` so you can show this off as a portfolio project.</p>
+      </form>
+      <div id="res-success" class="res-success" hidden>
+        Reservation saved locally! In a real app, this would call an API or send an email.
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>Collins Kitchen · Concept restaurant site built for portfolio use.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
